@@ -1,0 +1,138 @@
+{
+  "images": [
+    {
+      "id": "1",
+      "title": "Утренняя заря",
+      "url": "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop",
+      "category": "Пейзаж",
+      "price": 120000,
+      "date": "2024-12-01T12:00:00.000Z",
+      "featured": true,
+      "author": "Проказова Анна",
+      "size": "25x35 см"
+    },
+    {
+      "id": "2",
+      "title": "Портрет в алом",
+      "url": "https://images.unsplash.com/photo-1544006659-f0b21884ce1d?q=80&w=1200&auto=format&fit=crop",
+      "category": "Портрет",
+      "price": 90000,
+      "date": "2025-01-10T12:00:00.000Z",
+      "featured": true,
+      "author": "Фомина Виктория",
+      "size": "100x50 см"
+    },
+    {
+      "id": "3",
+      "title": "Абстрактные линии",
+      "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop",
+      "category": "Абстракция",
+      "price": 60000,
+      "date": "2025-05-20T12:00:00.000Z",
+      "featured": true,
+      "author": "Черепанова Мария",
+      "size": "42x30 см"
+    },
+    {
+      "id": "4",
+      "title": "Натюрморт с яблоками",
+      "url": "https://images.unsplash.com/photo-1546542327-122cac3c58da?q=80&w=1200&auto=format&fit=crop",
+      "category": "Натюрморт",
+      "price": 35000,
+      "date": "2025-03-05T12:00:00.000Z",
+      "featured": false,
+      "author": "Русаков Денис",
+      "size": "59x41 см"
+    },
+    {
+      "id": "5",
+      "title": "Морской ветер",
+      "url": "https://images.unsplash.com/photo-1501959915551-4e8a04a6ce37?q=80&w=1200&auto=format&fit=crop",
+      "category": "Пейзаж",
+      "price": 110000,
+      "date": "2025-07-12T12:00:00.000Z",
+      "featured": true,
+      "author": "Проказова Анна",
+      "size": "25x35 см"
+    },
+    {
+      "id": "6",
+      "title": "Свет и тени",
+      "url": "https://images.unsplash.com/photo-1514580426463-fd77dc4d0672?q=80&w=1200&auto=format&fit=crop",
+      "category": "Абстракция",
+      "price": 45000,
+      "date": "2025-06-02T12:00:00.000Z",
+      "featured": false,
+      "author": "Фомина Виктория",
+      "size": "100x50 см"
+    },
+    {
+      "id": "7",
+      "title": "Городской портрет",
+      "url": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=1200&auto=format&fit=crop",
+      "category": "Портрет",
+      "price": 80000,
+      "date": "2025-02-22T12:00:00.000Z",
+      "featured": false,
+      "author": "Черепанова Мария",
+      "size": "42x30 см"
+    },
+    {
+      "id": "8",
+      "title": "Тихий вечер",
+      "url": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1200&auto=format&fit=crop",
+      "category": "Пейзаж",
+      "price": 70000,
+      "date": "2025-07-01T12:00:00.000Z",
+      "featured": false,
+      "author": "Русаков Денис",
+      "size": "59x41 см"
+    },
+    {
+      "id": "9",
+      "title": "Синие волны",
+      "url": "https://images.unsplash.com/photo-1471897488648-5eae4ac6686b?q=80&w=1200&auto=format&fit=crop",
+      "category": "Пейзаж",
+      "price": 99000,
+      "date": "2025-04-28T12:00:00.000Z",
+      "featured": true,
+      "author": "Проказова Анна",
+      "size": "25x35 см"
+    },
+    {
+      "id": "10",
+      "title": "Яркая геометрия",
+      "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop",
+      "category": "Абстракция",
+      "price": 52000,
+      "date": "2025-03-18T12:00:00.000Z",
+      "featured": false,
+      "author": "Фомина Виктория",
+      "size": "100x50 см"
+    }
+  ],
+  "subscriptions": [],
+  "orders": [
+    {
+      "id": "cc6e",
+      "name": "Бондаренко Кристина",
+      "email": "goudacha@mail.ru",
+      "address": "г. Омск, ул. Ленина, 12",
+      "total": 99000,
+      "items": [
+        {
+          "id": "9",
+          "title": "Синие волны",
+          "url": "https://images.unsplash.com/photo-1471897488648-5eae4ac6686b?q=80&w=1200&auto=format&fit=crop",
+          "category": "Пейзаж",
+          "price": 99000,
+          "date": "2025-04-28T12:00:00.000Z",
+          "featured": true,
+          "author": "Проказова Анна",
+          "size": "25x35 см"
+        }
+      ],
+      "status": "pending"
+    }
+  ]
+}
